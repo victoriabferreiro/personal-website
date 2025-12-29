@@ -1,5 +1,5 @@
 import './parts/layout.css';
-import { LateralMenu } from './parts/LateralMenu';
+import { LateralMenu, MobileLateralMenu } from './parts/LateralMenu';
 import { Outlet, useLocation } from 'react-router';
 import { RollingFooter } from './parts/RollingFooter';
 import { useEffect } from 'react';
@@ -23,6 +23,7 @@ const App = () => {
     <div className='main'>
       <div className='main-grid'>
         <LateralMenu />
+        <MobileLateralMenu />
         <div className='content'>
           <Outlet />
         </div>

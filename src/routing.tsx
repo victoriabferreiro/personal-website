@@ -1,7 +1,7 @@
 import { createHashRouter } from 'react-router';
 import App from './App';
 
-export const basename = import.meta.env.DEV ? '' : 'mvbf-website';
+export const basename = ''; //import.meta.env.DEV ? '' : 'mvbf-website';
 export const routing = createHashRouter(
   [
     {

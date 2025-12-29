@@ -19,12 +19,22 @@
   }
 }
 
+@media (max-width: 768px) {
+  .main .main-grid .content {
+    width: 95%;
+    margin-left: 1em;
+  }
+}
+
 .content-title {
   margin-top: 16em;
   justify-items: start;
   font-weight: 600;
   line-height: 1.1;
 
+  @media (max-width: 865px) {
+    margin-top: 9.5em;
+  }
   span {
     color: rgba(0, 0, 0, 0.2);
   }

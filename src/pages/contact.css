@@ -6,6 +6,10 @@
     letter-spacing: -0.05em;
     padding-left: 8px;
 
+    @media (max-width: 768px) {
+      font-size: 2rem;
+    }
+
     span {
       color: rgba(0, 0, 0, 0.2);
     }

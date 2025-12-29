@@ -5,6 +5,7 @@
   height: 5%;
   min-width: 100vw;
   pointer-events: none;
+  z-index: 3;
 
   .scroll-container {
     flex-grow: 1;
